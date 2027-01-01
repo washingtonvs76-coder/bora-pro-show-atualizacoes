@@ -1,0 +1,12 @@
+{
+  "versaoCodigoCliente": 9,
+  "versaoNomeCliente": "9",
+  "versaoCodigoAdmin": 8,
+  "versaoNomeAdmin": "8",
+  "cliente": "https://raw.githubusercontent.com/washingtonvs76-coder/bora-pro-show-atualizacoes/main/cliente.apk.b64",
+  "admin": "https://raw.githubusercontent.com/washingtonvs76-coder/bora-pro-show-atualizacoes/main/admin.apk.b64",
+  "sha256": {
+    "cliente": "0f87ceabcb1786609ebe23c0d058523de78c11472ef708171c9128b2e8e479f3",
+    "admin": "f6cec80266a402d214436bae3ff3e278947795f459aa8d2f28c764f71dd09e79"
+  }
+}
