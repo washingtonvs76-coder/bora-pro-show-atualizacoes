@@ -1,13 +1,13 @@
 {
-  "versaoCodigoCliente": 12,
-  "versaoNomeCliente": "12",
+  "versaoCodigoCliente": 13,
+  "versaoNomeCliente": "13",
   "versaoCodigoAdmin": 10,
   "versaoNomeAdmin": "10",
   "cliente": "https://raw.githubusercontent.com/washingtonvs76-coder/bora-pro-show-atualizacoes/main/cliente.apk.b64",
   "admin": "",
   "sha256": {
-    "cliente": "15c781e33cecd4ada8ee4890c8eb4006ea0b71e12a1be5437d1fbec794af729e",
+    "cliente": "937cf80ee2d8735c6e8cfb1264f0995a6265f5a322575be86c477e7e22e3b645",
     "admin": ""
   },
-  "nota": "Cliente v12 sem barra/botao de atualizacao (automatica por dentro). Administrador v13 entregue privado ao dono e nao publicado nesta fonte publica (prova do dono dentro do aplicativo). versaoCodigoAdmin fica 10 de proposito: sem endereco publico do Administrador, numero maior acenderia vermelho sem download e travaria a atualizacao do Cliente nos Administradores antigos."
+  "nota": "Cliente v13 abre direto no servidor proprio /app, sem folha. Administrador v14 privado ao dono, fora desta fonte publica."
 }
