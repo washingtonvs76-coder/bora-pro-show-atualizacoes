@@ -1,12 +1,13 @@
 {
-  "versaoCodigoCliente": 10,
-  "versaoNomeCliente": "10",
+  "versaoCodigoCliente": 11,
+  "versaoNomeCliente": "11",
   "versaoCodigoAdmin": 10,
   "versaoNomeAdmin": "10",
   "cliente": "https://raw.githubusercontent.com/washingtonvs76-coder/bora-pro-show-atualizacoes/main/cliente.apk.b64",
-  "admin": "https://raw.githubusercontent.com/washingtonvs76-coder/bora-pro-show-atualizacoes/main/admin.apk.b64",
+  "admin": "",
   "sha256": {
-    "cliente": "2ac793bdc95125abcacf9485c7317b208a0cc58fbabdb22c43d3f5180de58aa1",
-    "admin": "df04346a6e1a1c3c46768fe7c66255d4f8d05a317f6adbd890cbd90c33119c0d"
-  }
+    "cliente": "61f452c2573df89ca2225db804246d1f15d9fd2e96d94bf5715872c499b3049a",
+    "admin": ""
+  },
+  "nota": "Cliente v11 sem barra/botao de atualizacao (automatica por dentro). Administrador nao e publicado nesta fonte publica; entrega privada ao dono."
 }
