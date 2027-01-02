@@ -1,13 +1,13 @@
 {
-  "versaoCodigoCliente": 13,
-  "versaoNomeCliente": "13",
+  "versaoCodigoCliente": 14,
+  "versaoNomeCliente": "14",
   "versaoCodigoAdmin": 10,
   "versaoNomeAdmin": "10",
   "cliente": "https://raw.githubusercontent.com/washingtonvs76-coder/bora-pro-show-atualizacoes/main/cliente.apk.b64",
   "admin": "",
   "sha256": {
-    "cliente": "937cf80ee2d8735c6e8cfb1264f0995a6265f5a322575be86c477e7e22e3b645",
+    "cliente": "b09504695b85ef539298f09681022617379a3c2c411c15548dfced6c4a07ac95",
     "admin": ""
   },
-  "nota": "Cliente v13 abre direto no servidor proprio /app, sem folha. Administrador v14 privado ao dono, fora desta fonte publica."
+  "nota": "Cliente v14 e Administrador v14, sempre a mesma versao (regra Washington 2027-01-02). Cliente abre direto no servidor proprio /app, sem folha. Administrador privado ao dono, fora desta fonte publica; versaoCodigoAdmin fica 10 de proposito para nao acender vermelho sem download nos administradores antigos."
 }

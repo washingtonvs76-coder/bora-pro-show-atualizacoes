@@ -13,9 +13,11 @@ acenderia o botão vermelho sem download e travaria a atualização
 do Cliente nos Administradores antigos. O Administrador v13 em
 diante ignora versão sem endereço público.
 
-Estado 2027-01-02: Cliente v12 nesta fonte (sha256 no
-`versao.json`); Administrador v13 privado, um botão só
+Estado 2027-01-02: Cliente v14 nesta fonte (sha256 no
+`versao.json`); Administrador v14 privado, um botão só
 verde/vermelho com linha amarela, sem botão repetido do painel.
+Regra Washington 2027-01-02: Cliente e Administrador sempre na
+mesma versão; subir um, subir o outro junto.
 
 Cliente lê `versao.json` a cada 60 segundos e ao reabrir, sem
 botão/barra visível; atualização por dentro. Administrador tem um
